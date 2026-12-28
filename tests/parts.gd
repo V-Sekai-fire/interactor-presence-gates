@@ -23,4 +23,4 @@ static func dir(here: String, part: String) -> String:
 
 
 static func source(here: String, part: String) -> String:
-	return FileAccess.get_file_as_string(dir(here, part).path_join(part + ".sgd"))
+	return FileAccess.get_file_as_string(dir(here, part).path_join("guest").path_join(part + ".sgd"))
