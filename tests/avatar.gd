@@ -60,7 +60,7 @@ func build(follow_dir: String, glb: String, bodies: PackedStringArray, zero: Pac
 		drive.append_array(row)
 	var hips := PackedInt32Array([names.find(HIP_BONES[0]), names.find(HIP_BONES[1]), bodies.find(HIP_BODIES[0]), bodies.find(HIP_BODIES[1])])
 	var script: Object = ClassDB.instantiate("SafeGDScript")
-	script.set_source_code(FileAccess.get_file_as_string(follow_dir.path_join("follow.sgd")))
+	script.set_source_code(FileAccess.get_file_as_string(follow_dir.path_join("guest/follow.sgd")))
 	if script.get_compile_error() != "":
 		error = script.get_compile_error()
 		return false
